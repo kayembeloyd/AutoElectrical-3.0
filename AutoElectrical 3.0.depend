@@ -1,0 +1,92 @@
+# depslib dependency file v1.0
+1670355878 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\app.cpp
+	"App.h"
+
+1670034328 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\app.h
+	<windows.h>
+	<gdiplus.h>
+	<iostream>
+	<vector>
+	<cmath>
+	"AppCommandMode.h"
+	"AppDrawableObject.h"
+	"AppDrawableObjectWall.h"
+	"AppDrawableObjectSwitch.h"
+	"AppDrawableObjectOutlet.h"
+	"AppDrawableObjectOpening.h"
+	"AppDrawableObjectControlBoard.h"
+	"AppDrawableObjectConnection.h"
+	"AppDrawableObjectIndicator.h"
+	"../AppCalculationEngine.h"
+
+1670213210 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\appcommandmode.h
+	<windows.h>
+	<bitset>
+
+1670157049 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\appdrawableobject.h
+	<iostream>
+	<windows.h>
+	<gdiplus.h>
+
+1670155410 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\appdrawableobjectwall.h
+	<AppDrawableObject.h>
+
+1669942633 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\appdrawableobjectswitch.h
+	<AppDrawableObject.h>
+
+1669942973 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\appdrawableobjectoutlet.h
+	<AppDrawableObject.h>
+
+1670216310 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\appdrawableobjectopening.h
+	<AppDrawableObject.h>
+
+1669942953 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\appdrawableobjectcontrolboard.h
+	<AppDrawableObject.h>
+
+1669942943 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\appdrawableobjectconnection.h
+	<AppDrawableObject.h>
+
+1670213195 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\appcommandmode.cpp
+	"AppCommandMode.h"
+
+1670157091 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\appdrawableobject.cpp
+	"AppDrawableObject.h"
+
+1669943051 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\appdrawableobjectconnection.cpp
+	"AppDrawableObjectConnection.h"
+
+1669943058 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\appdrawableobjectcontrolboard.cpp
+	"AppDrawableObjectControlBoard.h"
+
+1670216416 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\appdrawableobjectopening.cpp
+	"AppDrawableObjectOpening.h"
+
+1669943079 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\appdrawableobjectoutlet.cpp
+	"AppDrawableObjectOutlet.h"
+
+1669943087 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\appdrawableobjectswitch.cpp
+	"AppDrawableObjectSwitch.h"
+
+1670157643 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\appdrawableobjectwall.cpp
+	"AppDrawableObjectWall.h"
+
+1670168822 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\main.cpp
+	<tchar.h>
+	<windows.h>
+	<gdiplus.h>
+	<iostream>
+	"App.h"
+
+1670030982 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\appcalculationengine.h
+	<iostream>
+	<cmath>
+
+1670030941 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\appcalculationengine.cpp
+	"AppCalculationEngine.h"
+
+1670033711 source:c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\src\appdrawableobjectindicator.cpp
+	"AppDrawableObjectIndicator.h"
+
+1670032573 c:\users\pavilion\documents\autoelectrical\projects\autoelectricalv2\autoelectrical 3.0\include\appdrawableobjectindicator.h
+	<AppDrawableObject.h>
+

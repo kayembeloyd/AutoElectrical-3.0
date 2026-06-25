@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="AutoElectrical 3.0" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/AutoElectrical 3" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="include" />
+				</Compiler>
+				<Linker>
+					<Add option="-lgdiplus -lgdi32" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/AutoElectrical 3" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="include" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="AppCalculationEngine.cpp" />
+		<Unit filename="AppCalculationEngine.h" />
+		<Unit filename="include/App.h" />
+		<Unit filename="include/AppCommandMode.h" />
+		<Unit filename="include/AppDrawableObject.h" />
+		<Unit filename="include/AppDrawableObjectConnection.h" />
+		<Unit filename="include/AppDrawableObjectControlBoard.h" />
+		<Unit filename="include/AppDrawableObjectIndicator.h" />
+		<Unit filename="include/AppDrawableObjectOpening.h" />
+		<Unit filename="include/AppDrawableObjectOutlet.h" />
+		<Unit filename="include/AppDrawableObjectSwitch.h" />
+		<Unit filename="include/AppDrawableObjectWall.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="src/App.cpp" />
+		<Unit filename="src/AppCommandMode.cpp" />
+		<Unit filename="src/AppDrawableObject.cpp" />
+		<Unit filename="src/AppDrawableObjectConnection.cpp" />
+		<Unit filename="src/AppDrawableObjectControlBoard.cpp" />
+		<Unit filename="src/AppDrawableObjectIndicator.cpp" />
+		<Unit filename="src/AppDrawableObjectOpening.cpp" />
+		<Unit filename="src/AppDrawableObjectOutlet.cpp" />
+		<Unit filename="src/AppDrawableObjectSwitch.cpp" />
+		<Unit filename="src/AppDrawableObjectWall.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
